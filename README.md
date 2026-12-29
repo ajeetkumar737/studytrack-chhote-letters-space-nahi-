@@ -1,2 +1,2 @@
-# studytrack-chhote-letters-space-nahi-
+# studytrack
 StudyTrack - attendance, timetable aur study goals app
